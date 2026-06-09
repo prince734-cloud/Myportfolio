@@ -1,5 +1,5 @@
 import React from 'react'
-import Portfolio from './Components/portfoilio'
+import Portfolio from './Components/Portfolio'
 
 const App = () => {
   return (
